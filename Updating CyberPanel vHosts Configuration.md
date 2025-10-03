@@ -87,7 +87,7 @@ systemctl restart lshttpd.service || systemctl restart lsws
 │   ├── Domain1/
 │   ├── Domain2/
 │   └── ...
-└── httpd_config.conf       # Main configuration file
+└── vhosts.conf       # Main configuration file
 ```
 
 ## Troubleshooting
